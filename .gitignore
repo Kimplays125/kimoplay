@@ -1,0 +1,95 @@
+# Creado por https://www.toptal.com/developers/gitignore/api/windows,macos,angular
+# Editar en https://www.toptal.com/developers/gitignore?templates=windows,macos,angular
+
+### Angular ###
+## Angular ##
+# salida compilada
+distribución/
+tmp/
+app/**/*.js
+app/**/*.js.map
+
+# dependencias
+node_modules/
+componentes_bower/
+
+# Entornos de desarrollo integrados (IDE) y editores
+.idea/
+
+# varios
+.sass-caché/
+conectar.bloquear/
+cobertura/
+libpeerconnection.log/
+npm-debug.log
+testem.log
+tipificaciones/
+.angular/
+
+# e2e
+e2e/*.js
+e2e/*.map
+
+# Archivos del sistema
+.DS_Store/
+
+### macOS ###
+# General
+.DS_Store
+.ManzanaDoble
+.LSOverride
+
+# El icono debe terminar con dos \r
+Icono
+
+
+# Miniaturas
+._*
+
+# Archivos que podrían aparecer en la raíz de un volumen
+.RevisionesDocumento-V100
+.fseventsd
+Foco V100
+.ElementosTemporales
+Basura
+.VolumeIcon.icns
+.com.apple.timemachine.nopresentar
+
+# Directorios potencialmente creados en el recurso compartido remoto de AFP
+.AppleDB
+.AppleDesktop
+Carpeta de papelera de red
+Artículos temporales
+.apdisk
+
+### Parche para macOS ###
+# Archivos generados por iCloud
+*.icloud
+
+### Windows ###
+# Archivos de caché de miniaturas de Windows
+Thumbs.db
+Thumbs.db:encryptable
+ehthumbs.db
+ehthumbs_vista.db
+
+# Archivo de volcado
+*.stackdump
+
+# Archivo de configuración de la carpeta
+[Dd]esktop.ini
+
+# Papelera de reciclaje utilizada en recursos compartidos de archivos
+$RECICLAJE.CONTENEDOR/
+
+# Archivos del instalador de Windows
+*.taxi
+*.msi
+*.msix
+*.msm
+*.msp
+
+# Accesos directos de Windows
+*.lnk
+
+# Fin de https://www.toptal.com/developers/gitignore/api/windows,macos,angular
